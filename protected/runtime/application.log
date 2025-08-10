@@ -1,0 +1,1326 @@
+2025/08/09 09:34:40 [error] [exception.CException] CException: SiteController cannot find the requested view "//pages/dashboard". in C:\xampp\htdocs\yii\framework\web\CController.php:881
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(785): CController->renderPartial('//pages/dashboa...', NULL, true)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(13): CController->render('//pages/dashboa...')
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionDashboard()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('dashboard')
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/dashboard')
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#10 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/dashboard
+HTTP_REFERER=http://localhost/inova_clinic/
+---
+2025/08/09 11:46:13 [warning] [application] Validation failed: Array
+(
+    [password] => Array
+        (
+            [0] => Incorrect username, password, or role.
+        )
+
+)
+
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (27)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/09 11:47:29 [warning] [application] Validation failed: Array
+(
+    [role] => Array
+        (
+            [0] => Role cannot be blank.
+        )
+
+)
+
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (27)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/09 11:47:31 [warning] [application] Validation failed: Array
+(
+    [username] => Array
+        (
+            [0] => Username cannot be blank.
+        )
+
+    [password] => Array
+        (
+            [0] => Password cannot be blank.
+        )
+
+    [role] => Array
+        (
+            [0] => Role cannot be blank.
+        )
+
+)
+
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (27)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/09 11:48:50 [warning] [application] Validation failed: Array
+(
+    [username] => Array
+        (
+            [0] => Username cannot be blank.
+        )
+
+    [password] => Array
+        (
+            [0] => Password cannot be blank.
+        )
+
+    [role] => Array
+        (
+            [0] => Role cannot be blank.
+        )
+
+)
+
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (27)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/09 11:51:09 [error] [exception.CException] CException: LoginForm and its behaviors do not have a method or closure named "getErrorSummary". in C:\xampp\htdocs\yii\framework\base\CComponent.php:264
+Stack trace:
+#0 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(24): CComponent->__call('getErrorSummary', Array)
+#1 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionLogin()
+#2 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#5 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('login')
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/login')
+#7 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#8 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#9 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/login
+HTTP_REFERER=http://localhost/inova_clinic/
+---
+2025/08/09 13:00:22 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "index". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('index')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('index')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/index')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/index
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/09 13:01:10 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "index". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('index')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('index')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/index')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/index
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/09 13:01:11 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "index". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('index')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('index')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/index')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/index
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/09 13:01:12 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "index". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('index')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('index')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/index')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/index
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/09 13:01:12 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "index". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('index')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('index')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/index')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/index
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/09 13:02:20 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "index". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('index')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('index')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/index')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/index
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/09 13:02:21 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "index". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('index')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('index')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/index')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/index
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/09 13:02:22 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "index". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('index')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('index')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/index')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/index
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/09 13:02:22 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "index". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('index')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('index')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/index')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/index
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/09 13:02:22 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "index". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('index')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('index')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/index')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/index
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/09 13:02:23 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "index". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('index')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('index')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/index')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/index
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/09 13:02:28 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "index". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('index')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('index')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/index')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/index
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/09 13:07:41 [error] [exception.CHttpException.404] CHttpException: Unable to resolve the request "pengguna/index". in C:\xampp\htdocs\yii\framework\web\CWebApplication.php:286
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/index')
+#1 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#2 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#3 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/index
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/09 13:08:26 [error] [exception.CHttpException.404] CHttpException: Unable to resolve the request "pengguna/index". in C:\xampp\htdocs\yii\framework\web\CWebApplication.php:286
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/index')
+#1 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#2 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#3 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/index
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/10 08:01:44 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "ajaxPengguna". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('ajaxPengguna')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('ajaxPengguna')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/ajaxPenggu...')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/ajaxPengguna&draw=1&columns%5B0%5D%5Bdata%5D=&columns%5B0%5D%5Bname%5D=&columns%5B0%5D%5Bsearchable%5D=true&columns%5B0%5D%5Borderable%5D=true&columns%5B0%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B0%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B1%5D%5Bdata%5D=username&columns%5B1%5D%5Bname%5D=&columns%5B1%5D%5Bsearchable%5D=true&columns%5B1%5D%5Borderable%5D=true&columns%5B1%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B1%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B2%5D%5Bdata%5D=role&columns%5B2%5D%5Bname%5D=&columns%5B2%5D%5Bsearchable%5D=true&columns%5B2%5D%5Borderable%5D=true&columns%5B2%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B2%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B3%5D%5Bdata%5D=nama_lengkap&columns%5B3%5D%5Bname%5D=&columns%5B3%5D%5Bsearchable%5D=true&columns%5B3%5D%5Borderable%5D=true&columns%5B3%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B3%5D%5Bsearch%5D%5Bregex%5D=false&columns%5B4%5D%5Bdata%5D=id&columns%5B4%5D%5Bname%5D=&columns%5B4%5D%5Bsearchable%5D=false&columns%5B4%5D%5Borderable%5D=false&columns%5B4%5D%5Bsearch%5D%5Bvalue%5D=&columns%5B4%5D%5Bsearch%5D%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=1&order%5B0%5D%5Bdir%5D=asc&start=0&length=10&search%5Bvalue%5D=&search%5Bregex%5D=false&_=1754805704010
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/listPengguna
+---
+2025/08/10 08:09:27 [error] [exception.CHttpException.404] CHttpException: Unable to resolve the request "pengguna/listPengguna". in C:\xampp\htdocs\yii\framework\web\CWebApplication.php:286
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/listPe...')
+#1 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#2 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#3 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/listPengguna
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/listPengguna
+---
+2025/08/10 08:25:37 [error] [exception.CHttpException.404] CHttpException: Unable to resolve the request "pengguna/update". in C:\xampp\htdocs\yii\framework\web\CWebApplication.php:286
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/update')
+#1 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#2 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#3 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/update&id=5
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/listPengguna
+---
+2025/08/10 08:26:09 [error] [exception.CHttpException.404] CHttpException: Unable to resolve the request "pengguna/delete?id=5". in C:\xampp\htdocs\yii\framework\web\CWebApplication.php:286
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/delete...')
+#1 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#2 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#3 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/delete?id=5
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/listPengguna
+---
+2025/08/10 08:27:52 [error] [exception.CHttpException.404] CHttpException: Unable to resolve the request "pengguna/create". in C:\xampp\htdocs\yii\framework\web\CWebApplication.php:286
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/create')
+#1 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#2 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#3 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/create
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/listPengguna
+---
+2025/08/10 08:28:15 [error] [exception.CHttpException.404] CHttpException: Unable to resolve the request "pengguna/update". in C:\xampp\htdocs\yii\framework\web\CWebApplication.php:286
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/update')
+#1 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#2 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#3 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/update&id=5
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/listPengguna
+---
+2025/08/10 08:28:37 [error] [exception.CHttpException.404] CHttpException: Unable to resolve the request "pengguna/delete?id=5". in C:\xampp\htdocs\yii\framework\web\CWebApplication.php:286
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/delete...')
+#1 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#2 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#3 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/delete?id=5
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/listPengguna
+---
+2025/08/10 08:43:38 [error] [exception.CHttpException.404] CHttpException: Unable to resolve the request "pengguna/index". in C:\xampp\htdocs\yii\framework\web\CWebApplication.php:286
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/index')
+#1 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#2 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#3 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/index
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPengguna
+---
+2025/08/10 08:44:06 [error] [exception.CHttpException.404] CHttpException: Unable to resolve the request "pengguna/index". in C:\xampp\htdocs\yii\framework\web\CWebApplication.php:286
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('pengguna/index')
+#1 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#2 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#3 {main}
+REQUEST_URI=/inova_clinic/index.php?r=pengguna/index
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPengguna
+---
+2025/08/10 08:54:16 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "deletePengguna?id=6". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('deletePengguna?...')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('deletePengguna?...')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/deletePeng...')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/deletePengguna?id=6
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/listPengguna
+---
+2025/08/10 08:56:00 [error] [exception.CHttpException.400] CHttpException: Your request is invalid. in C:\xampp\htdocs\yii\framework\web\CController.php:337
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(309): CController->invalidActionParams(Object(CInlineAction))
+#1 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#2 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#3 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('deletePengguna')
+#4 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/deletePeng...')
+#5 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#6 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#7 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/deletePengguna
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/listPengguna
+---
+2025/08/10 08:56:07 [error] [exception.CHttpException.400] CHttpException: Your request is invalid. in C:\xampp\htdocs\yii\framework\web\CController.php:337
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(309): CController->invalidActionParams(Object(CInlineAction))
+#1 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#2 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#3 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('deletePengguna')
+#4 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/deletePeng...')
+#5 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#6 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#7 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/deletePengguna
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/listPengguna
+---
+2025/08/10 09:14:52 [error] [exception.CException] CException: Property "CWebUser.username" is not defined. in C:\xampp\htdocs\yii\framework\base\CComponent.php:130
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\auth\CWebUser.php(146): CComponent->__get('username')
+#1 C:\xampp\htdocs\inova_clinic\protected\views\layouts\app.php(83): CWebUser->__get('username')
+#2 C:\xampp\htdocs\yii\framework\web\CBaseController.php(126): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\yii\framework\web\CBaseController.php(95): CBaseController->renderInternal('C:\\xampp\\htdocs...', Array, true)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(787): CBaseController->renderFile('C:\\xampp\\htdocs...', Array, true)
+#5 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(60): CController->render('pages/pengguna/...', Array)
+#6 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionListPengguna()
+#7 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#8 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#9 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#10 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('listPengguna')
+#11 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/listPenggu...')
+#12 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/listPengguna
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/editPengguna&id=5
+---
+2025/08/10 09:59:48 [error] [system.db.CDbCommand] CDbCommand::fetchAll() failed: SQLSTATE[42703]: Undefined column: 7 ERROR:  column "created_at" does not exist
+LINE 1: SELECT * FROM "tindakan" "t" ORDER BY created_at ASC LIMIT 1...
+                                              ^. The SQL statement executed was: SELECT * FROM "tindakan" "t" ORDER BY created_at ASC LIMIT 10.
+in C:\xampp\htdocs\inova_clinic\protected\views\site\pages\tindakan\list-tindakan.php (26)
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (338)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 09:59:48 [error] [exception.CDbException] CDbException: CDbCommand failed to execute the SQL statement: SQLSTATE[42703]: Undefined column: 7 ERROR:  column "created_at" does not exist
+LINE 1: SELECT * FROM "tindakan" "t" ORDER BY created_at ASC LIMIT 1...
+                                              ^. The SQL statement executed was: SELECT * FROM "tindakan" "t" ORDER BY created_at ASC LIMIT 10 in C:\xampp\htdocs\yii\framework\db\CDbCommand.php:543
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\db\CDbCommand.php(396): CDbCommand->queryInternal('fetchAll', Array, Array)
+#1 C:\xampp\htdocs\yii\framework\db\ar\CActiveRecord.php(1359): CDbCommand->queryAll()
+#2 C:\xampp\htdocs\yii\framework\db\ar\CActiveRecord.php(1478): CActiveRecord->query(Object(CDbCriteria), true)
+#3 C:\xampp\htdocs\yii\framework\web\CActiveDataProvider.php(199): CActiveRecord->findAll(Object(CDbCriteria))
+#4 C:\xampp\htdocs\yii\framework\web\CDataProvider.php(168): CActiveDataProvider->fetchData()
+#5 C:\xampp\htdocs\inova_clinic\protected\views\site\pages\tindakan\list-tindakan.php(26): CDataProvider->getData()
+#6 C:\xampp\htdocs\yii\framework\web\CBaseController.php(126): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\yii\framework\web\CBaseController.php(95): CBaseController->renderInternal('C:\\xampp\\htdocs...', Array, true)
+#8 C:\xampp\htdocs\yii\framework\web\CController.php(872): CBaseController->renderFile('C:\\xampp\\htdocs...', Array, true)
+#9 C:\xampp\htdocs\yii\framework\web\CController.php(785): CController->renderPartial('pages/tindakan/...', Array, true)
+#10 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(338): CController->render('pages/tindakan/...', Array)
+#11 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionListTindakan()
+#12 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#13 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#14 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#15 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('listTindakan')
+#16 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/listTindak...')
+#17 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#18 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#19 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/listTindakan
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/listKunjungan
+---
+2025/08/10 10:01:26 [error] [system.db.CDbCommand] CDbCommand::fetchAll() failed: SQLSTATE[42703]: Undefined column: 7 ERROR:  column "created_at" does not exist
+LINE 1: SELECT * FROM "tindakan" "t" ORDER BY created_at ASC LIMIT 1...
+                                              ^. The SQL statement executed was: SELECT * FROM "tindakan" "t" ORDER BY created_at ASC LIMIT 10.
+in C:\xampp\htdocs\inova_clinic\protected\views\site\pages\tindakan\list-tindakan.php (25)
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (338)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 10:01:26 [error] [exception.CDbException] CDbException: CDbCommand failed to execute the SQL statement: SQLSTATE[42703]: Undefined column: 7 ERROR:  column "created_at" does not exist
+LINE 1: SELECT * FROM "tindakan" "t" ORDER BY created_at ASC LIMIT 1...
+                                              ^. The SQL statement executed was: SELECT * FROM "tindakan" "t" ORDER BY created_at ASC LIMIT 10 in C:\xampp\htdocs\yii\framework\db\CDbCommand.php:543
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\db\CDbCommand.php(396): CDbCommand->queryInternal('fetchAll', Array, Array)
+#1 C:\xampp\htdocs\yii\framework\db\ar\CActiveRecord.php(1359): CDbCommand->queryAll()
+#2 C:\xampp\htdocs\yii\framework\db\ar\CActiveRecord.php(1478): CActiveRecord->query(Object(CDbCriteria), true)
+#3 C:\xampp\htdocs\yii\framework\web\CActiveDataProvider.php(199): CActiveRecord->findAll(Object(CDbCriteria))
+#4 C:\xampp\htdocs\yii\framework\web\CDataProvider.php(168): CActiveDataProvider->fetchData()
+#5 C:\xampp\htdocs\inova_clinic\protected\views\site\pages\tindakan\list-tindakan.php(25): CDataProvider->getData()
+#6 C:\xampp\htdocs\yii\framework\web\CBaseController.php(126): require('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\yii\framework\web\CBaseController.php(95): CBaseController->renderInternal('C:\\xampp\\htdocs...', Array, true)
+#8 C:\xampp\htdocs\yii\framework\web\CController.php(872): CBaseController->renderFile('C:\\xampp\\htdocs...', Array, true)
+#9 C:\xampp\htdocs\yii\framework\web\CController.php(785): CController->renderPartial('pages/tindakan/...', Array, true)
+#10 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(338): CController->render('pages/tindakan/...', Array)
+#11 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionListTindakan()
+#12 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#13 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#14 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#15 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('listTindakan')
+#16 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/listTindak...')
+#17 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#18 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#19 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/listTindakan
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/listKunjungan
+---
+2025/08/10 10:26:25 [error] [php] Undefined variable $dataProvider (C:\xampp\htdocs\inova_clinic\protected\views\site\pages\wilayah\list-wilayah.php:26)
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CBaseController.php(126): require()
+#1 C:\xampp\htdocs\yii\framework\web\CBaseController.php(95): SiteController->renderInternal()
+#2 C:\xampp\htdocs\yii\framework\web\CController.php(872): SiteController->renderFile()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(785): SiteController->renderPartial()
+#4 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(140): SiteController->render()
+#5 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionListWilayah()
+#6 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams()
+#7 C:\xampp\htdocs\yii\framework\web\CController.php(286): SiteController->runAction()
+#8 C:\xampp\htdocs\yii\framework\web\CController.php(265): SiteController->runActionWithFilters()
+#9 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): SiteController->run()
+#10 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#11 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#12 C:\xampp\htdocs\inova_clinic\index.php(13): CWebApplication->run()
+REQUEST_URI=/inova_clinic/index.php?r=site/listWilayah
+in C:\xampp\htdocs\inova_clinic\protected\views\site\pages\wilayah\list-wilayah.php (26)
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (140)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 10:29:33 [error] [php] Undefined variable $kunjungans (C:\xampp\htdocs\inova_clinic\protected\views\site\pages\kunjungan\list-kunjungan.php:24)
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CBaseController.php(126): require()
+#1 C:\xampp\htdocs\yii\framework\web\CBaseController.php(95): SiteController->renderInternal()
+#2 C:\xampp\htdocs\yii\framework\web\CController.php(872): SiteController->renderFile()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(785): SiteController->renderPartial()
+#4 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(268): SiteController->render()
+#5 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionListKunjungan()
+#6 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams()
+#7 C:\xampp\htdocs\yii\framework\web\CController.php(286): SiteController->runAction()
+#8 C:\xampp\htdocs\yii\framework\web\CController.php(265): SiteController->runActionWithFilters()
+#9 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): SiteController->run()
+#10 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#11 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#12 C:\xampp\htdocs\inova_clinic\index.php(13): CWebApplication->run()
+REQUEST_URI=/inova_clinic/index.php?r=site/listKunjungan
+in C:\xampp\htdocs\inova_clinic\protected\views\site\pages\kunjungan\list-kunjungan.php (24)
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (268)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 10:46:15 [error] [exception.ParseError] ParseError: syntax error, unexpected token "<", expecting "function" or "const" in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php:459
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(276): CWebApplication->createController('')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('')
+#2 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#3 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#4 {main}
+REQUEST_URI=/inova_clinic/
+---
+2025/08/10 10:46:19 [error] [exception.ParseError] ParseError: syntax error, unexpected token "<", expecting "function" or "const" in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php:459
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(276): CWebApplication->createController('')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('')
+#2 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#3 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#4 {main}
+REQUEST_URI=/inova_clinic/
+---
+2025/08/10 10:46:20 [error] [exception.ParseError] ParseError: syntax error, unexpected token "<", expecting "function" or "const" in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php:459
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(276): CWebApplication->createController('')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('')
+#2 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#3 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#4 {main}
+REQUEST_URI=/inova_clinic/
+---
+2025/08/10 10:46:21 [error] [exception.ParseError] ParseError: syntax error, unexpected token "<", expecting "function" or "const" in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php:459
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(276): CWebApplication->createController('')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('')
+#2 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#3 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#4 {main}
+REQUEST_URI=/inova_clinic/
+---
+2025/08/10 10:46:46 [error] [exception.CHttpException.404] CHttpException: Unable to resolve the request "test/hashAdmin123". in C:\xampp\htdocs\yii\framework\web\CWebApplication.php:286
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('test/hashAdmin1...')
+#1 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#2 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#3 {main}
+REQUEST_URI=/inova_clinic/index.php?r=test/hashAdmin123
+---
+2025/08/10 10:46:53 [error] [exception.CHttpException.404] CHttpException: Unable to resolve the request "hashAdmin123". in C:\xampp\htdocs\yii\framework\web\CWebApplication.php:286
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('hashAdmin123')
+#1 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#2 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#3 {main}
+REQUEST_URI=/inova_clinic/index.php?r=hashAdmin123
+---
+2025/08/10 10:47:39 [error] [exception.CHttpException.404] CHttpException: Unable to resolve the request "hashAdmin123". in C:\xampp\htdocs\yii\framework\web\CWebApplication.php:286
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('hashAdmin123')
+#1 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#2 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#3 {main}
+REQUEST_URI=/inova_clinic/index.php?r=hashAdmin123
+---
+2025/08/10 11:25:41 [error] [system.db.CDbCommand] CDbCommand::execute() failed: SQLSTATE[23503]: Foreign key violation: 7 ERROR:  insert or update on table "pasien" violates foreign key constraint "fk_pasien_kunjungan"
+DETAIL:  Key (kunjungan_id)=(2) is not present in table "transaksi".. The SQL statement executed was: INSERT INTO "pasien" ("nama", "nik", "alamat", "tanggal_lahir", "jenis_kelamin", "kunjungan_id", "keterangan_kunjungan", "id_pengguna") VALUES (:yp0, :yp1, :yp2, :yp3, :yp4, :yp5, :yp6, :yp7).
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (467)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 11:25:41 [error] [exception.CDbException] CDbException: CDbCommand failed to execute the SQL statement: SQLSTATE[23503]: Foreign key violation: 7 ERROR:  insert or update on table "pasien" violates foreign key constraint "fk_pasien_kunjungan"
+DETAIL:  Key (kunjungan_id)=(2) is not present in table "transaksi".. The SQL statement executed was: INSERT INTO "pasien" ("nama", "nik", "alamat", "tanggal_lahir", "jenis_kelamin", "kunjungan_id", "keterangan_kunjungan", "id_pengguna") VALUES (:yp0, :yp1, :yp2, :yp3, :yp4, :yp5, :yp6, :yp7) in C:\xampp\htdocs\yii\framework\db\CDbCommand.php:358
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\db\ar\CActiveRecord.php(1083): CDbCommand->execute()
+#1 C:\xampp\htdocs\yii\framework\db\ar\CActiveRecord.php(811): CActiveRecord->insert(NULL)
+#2 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(467): CActiveRecord->save(false)
+#3 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionAddPasien()
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#6 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('addPasien')
+#8 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/addPasien')
+#9 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/addPasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 11:27:14 [error] [php] include(Transaksi.php): Failed to open stream: No such file or directory (C:\xampp\htdocs\yii\framework\YiiBase.php:463)
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\YiiBase.php(463): include()
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(468): autoload()
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionAddPasien()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams()
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): SiteController->runAction()
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): SiteController->runActionWithFilters()
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): SiteController->run()
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CWebApplication->run()
+REQUEST_URI=/inova_clinic/index.php?r=site/addPasien
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (468)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 11:34:15 [error] [exception.CException] CException: SiteController cannot find the requested view "pages/pendaftaran/add-pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:881
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(785): CController->renderPartial('pages/pendaftar...', Array, true)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(476): CController->render('pages/pendaftar...', Array)
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionAddPasien()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('addPasien')
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/addPasien')
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#10 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/addPasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/10 11:34:19 [error] [exception.CException] CException: SiteController cannot find the requested view "pages/pendaftaran/add-pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:881
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(785): CController->renderPartial('pages/pendaftar...', Array, true)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(476): CController->render('pages/pendaftar...', Array)
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionAddPasien()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('addPasien')
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/addPasien')
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#10 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/addPasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/10 11:34:38 [error] [exception.CException] CException: SiteController cannot find the requested view "pages/pendaftaran/addPasien". in C:\xampp\htdocs\yii\framework\web\CController.php:881
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(785): CController->renderPartial('pages/pendaftar...', Array, true)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(476): CController->render('pages/pendaftar...', Array)
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionAddPasien()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('addPasien')
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/addPasien')
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#10 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/addPasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/10 11:34:39 [error] [exception.CException] CException: SiteController cannot find the requested view "pages/pendaftaran/addPasien". in C:\xampp\htdocs\yii\framework\web\CController.php:881
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(785): CController->renderPartial('pages/pendaftar...', Array, true)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(476): CController->render('pages/pendaftar...', Array)
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionAddPasien()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('addPasien')
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/addPasien')
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#10 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/addPasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/10 11:35:18 [error] [exception.CException] CException: SiteController cannot find the requested view "pages/pendaftaran/addPasien". in C:\xampp\htdocs\yii\framework\web\CController.php:881
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(785): CController->renderPartial('pages/pendaftar...', Array, true)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(476): CController->render('pages/pendaftar...', Array)
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionAddPasien()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('addPasien')
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/addPasien')
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#10 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/addPasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/10 11:37:16 [error] [exception.CException] CException: SiteController cannot find the requested view "pages/pendaftaran/add-pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:881
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(785): CController->renderPartial('pages/pendaftar...', Array, true)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(471): CController->render('pages/pendaftar...', Array)
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionAddPasien()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('addPasien')
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/addPasien')
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#10 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/addPasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/10 11:37:23 [error] [exception.CException] CException: SiteController cannot find the requested view "pages/pendaftaran/add-pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:881
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(785): CController->renderPartial('pages/pendaftar...', Array, true)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(471): CController->render('pages/pendaftar...', Array)
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionAddPasien()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('addPasien')
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/addPasien')
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#10 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/addPasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/10 11:37:34 [error] [exception.CException] CException: SiteController cannot find the requested view "pages/pasien/add-pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:881
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(785): CController->renderPartial('pages/pasien/ad...', Array, true)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(471): CController->render('pages/pasien/ad...', Array)
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionAddPasien()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('addPasien')
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/addPasien')
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#10 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/addPasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/10 11:37:35 [error] [exception.CException] CException: SiteController cannot find the requested view "pages/pasien/add-pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:881
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(785): CController->renderPartial('pages/pasien/ad...', Array, true)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(471): CController->render('pages/pasien/ad...', Array)
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionAddPasien()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('addPasien')
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/addPasien')
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#10 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/addPasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/10 11:37:41 [error] [exception.CException] CException: SiteController cannot find the requested view "pages/pendaftaran/add-pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:881
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(785): CController->renderPartial('pages/pendaftar...', Array, true)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(471): CController->render('pages/pendaftar...', Array)
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionAddPasien()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('addPasien')
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/addPasien')
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#10 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/addPasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/10 11:37:42 [error] [exception.CException] CException: SiteController cannot find the requested view "pages/pendaftaran/add-pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:881
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(785): CController->renderPartial('pages/pendaftar...', Array, true)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(471): CController->render('pages/pendaftar...', Array)
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionAddPasien()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('addPasien')
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/addPasien')
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#10 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/addPasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/10 11:40:21 [warning] [application] Failed to set unsafe attribute "keterangan_kunjungan" of "Pasien".
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (465)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 11:40:21 [error] [system.db.CDbCommand] CDbCommand::execute() failed: SQLSTATE[23503]: Foreign key violation: 7 ERROR:  insert or update on table "pasien" violates foreign key constraint "fk_pasien_kunjungan"
+DETAIL:  Key (kunjungan_id)=(2) is not present in table "transaksi".. The SQL statement executed was: INSERT INTO "pasien" ("nama", "nik", "alamat", "tanggal_lahir", "jenis_kelamin", "kunjungan_id", "id_pengguna") VALUES (:yp0, :yp1, :yp2, :yp3, :yp4, :yp5, :yp6).
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (466)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 11:40:21 [error] [exception.CDbException] CDbException: CDbCommand failed to execute the SQL statement: SQLSTATE[23503]: Foreign key violation: 7 ERROR:  insert or update on table "pasien" violates foreign key constraint "fk_pasien_kunjungan"
+DETAIL:  Key (kunjungan_id)=(2) is not present in table "transaksi".. The SQL statement executed was: INSERT INTO "pasien" ("nama", "nik", "alamat", "tanggal_lahir", "jenis_kelamin", "kunjungan_id", "id_pengguna") VALUES (:yp0, :yp1, :yp2, :yp3, :yp4, :yp5, :yp6) in C:\xampp\htdocs\yii\framework\db\CDbCommand.php:358
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\db\ar\CActiveRecord.php(1083): CDbCommand->execute()
+#1 C:\xampp\htdocs\yii\framework\db\ar\CActiveRecord.php(811): CActiveRecord->insert(NULL)
+#2 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(466): CActiveRecord->save()
+#3 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionAddPasien()
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#6 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('addPasien')
+#8 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/addPasien')
+#9 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/addPasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 11:43:53 [warning] [application] Failed to set unsafe attribute "keterangan_kunjungan" of "Pasien".
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (465)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 11:43:54 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('pasien')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('pasien')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/pasien')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/pasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 11:45:26 [warning] [application] Failed to set unsafe attribute "keterangan_kunjungan" of "Pasien".
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (465)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 11:45:26 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('pasien')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('pasien')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/pasien')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/pasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 11:46:31 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('pasien')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('pasien')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/pasien')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/pasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 11:46:33 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('pasien')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('pasien')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/pasien')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/pasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 11:46:33 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('pasien')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('pasien')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/pasien')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/pasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 11:46:34 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('pasien')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('pasien')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/pasien')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/pasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 11:46:34 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('pasien')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('pasien')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/pasien')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/pasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 11:46:34 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('pasien')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('pasien')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/pasien')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/pasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 11:46:35 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('pasien')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('pasien')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/pasien')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/pasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 11:46:35 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('pasien')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('pasien')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/pasien')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/pasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 11:47:21 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('pasien')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('pasien')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/pasien')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/pasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 11:47:22 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('pasien')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('pasien')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/pasien')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/pasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 11:47:22 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('pasien')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('pasien')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/pasien')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/pasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 11:47:22 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('pasien')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('pasien')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/pasien')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/pasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 11:47:22 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('pasien')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('pasien')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/pasien')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/pasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 11:47:31 [warning] [application] Failed to set unsafe attribute "keterangan_kunjungan" of "Pasien".
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (465)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 12:04:43 [error] [exception.CException] CException: SiteController cannot find the requested view "pages/pendaftaran/list-pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:881
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(785): CController->renderPartial('pages/pendaftar...', Array, true)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(479): CController->render('pages/pendaftar...', Array)
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionListPasien()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('listPasien')
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/listPasien')
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#10 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/listPasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 12:06:08 [error] [exception.CException] CException: SiteController cannot find the requested view "pages/pendaftaran/list-pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:881
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(785): CController->renderPartial('pages/pendaftar...', Array, true)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(479): CController->render('pages/pendaftar...', Array)
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionListPasien()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('listPasien')
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/listPasien')
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#10 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/listPasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 12:06:29 [error] [exception.CException] CException: SiteController cannot find the requested view "pages/pendaftaran/list-pasien". in C:\xampp\htdocs\yii\framework\web\CController.php:881
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(785): CController->renderPartial('pages/pendaftar...', Array, true)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(479): CController->render('pages/pendaftar...', Array)
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionListPasien()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('listPasien')
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/listPasien')
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#10 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/listPasien
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addPasien
+---
+2025/08/10 12:59:02 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "listTransaksi". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('listTransaksi')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('listTransaksi')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/listTransa...')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/listTransaksi
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addTransaksi
+---
+2025/08/10 13:52:46 [error] [php] include(Invoice.php): Failed to open stream: No such file or directory (C:\xampp\htdocs\yii\framework\YiiBase.php:463)
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\YiiBase.php(463): include()
+#1 C:\xampp\htdocs\inova_clinic\protected\views\site\pages\invoice\list-invoice.php(72): autoload()
+#2 C:\xampp\htdocs\yii\framework\web\CBaseController.php(126): require()
+#3 C:\xampp\htdocs\yii\framework\web\CBaseController.php(95): SiteController->renderInternal()
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(872): SiteController->renderFile()
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(785): SiteController->renderPartial()
+#6 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(567): SiteController->render()
+#7 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionListInvoice()
+#8 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams()
+#9 C:\xampp\htdocs\yii\framework\web\CController.php(286): SiteController->runAction()
+#10 C:\xampp\htdocs\yii\framework\web\CController.php(265): SiteController->runActionWithFilters()
+#11 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): SiteController->run()
+#12 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#13 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#14 C:\xampp\htdocs\inova_clinic\index.php(13): CWebApplication->run()
+REQUEST_URI=/inova_clinic/index.php?r=site/listInvoice
+in C:\xampp\htdocs\inova_clinic\protected\views\site\pages\invoice\list-invoice.php (72)
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (567)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 14:22:22 [error] [exception.CException] CException: Property "CWebUser.role" is not defined. in C:\xampp\htdocs\yii\framework\base\CComponent.php:130
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\auth\CWebUser.php(146): CComponent->__get('role')
+#1 C:\xampp\htdocs\inova_clinic\protected\views\layouts\app.php(56): CWebUser->__get('role')
+#2 C:\xampp\htdocs\yii\framework\web\CBaseController.php(126): require('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\yii\framework\web\CBaseController.php(95): CBaseController->renderInternal('C:\\xampp\\htdocs...', Array, true)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(787): CBaseController->renderFile('C:\\xampp\\htdocs...', Array, true)
+#5 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(567): CController->render('pages/invoice/l...', Array)
+#6 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionListInvoice()
+#7 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#8 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#9 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#10 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('listInvoice')
+#11 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/listInvoic...')
+#12 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/listInvoice
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/dashboard
+---
+2025/08/10 14:35:35 [error] [exception.CHttpException.400] CHttpException: Your request is invalid. in C:\xampp\htdocs\yii\framework\web\CController.php:337
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(309): CController->invalidActionParams(Object(CInlineAction))
+#1 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#2 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#3 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('addInvoice')
+#4 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/addInvoice')
+#5 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#6 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#7 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/addInvoice&transaksi_id=2
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/listInvoice
+---
+2025/08/10 14:37:27 [error] [exception.CException] CException: Property "Invoice.user_id" is not defined. in C:\xampp\htdocs\yii\framework\base\CComponent.php:172
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\db\ar\CActiveRecord.php(162): CComponent->__set('user_id', 4)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(588): CActiveRecord->__set('user_id', 4)
+#2 [internal function]: SiteController->actionAddInvoice('2')
+#3 C:\xampp\htdocs\yii\framework\web\actions\CAction.php(114): ReflectionMethod->invokeArgs(Object(SiteController), Array)
+#4 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(47): CAction->runWithParamsInternal(Object(SiteController), Object(ReflectionMethod), Array)
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#6 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#7 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#8 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('addInvoice')
+#9 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/addInvoice')
+#10 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#11 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#12 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/addInvoice&id=2
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/addInvoice&id=2
+---
+2025/08/10 14:47:21 [error] [exception.CHttpException.404] CHttpException: The system is unable to find the requested action "downloadInvoice". in C:\xampp\htdocs\yii\framework\web\CController.php:486
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CController.php(270): CController->missingAction('downloadInvoice')
+#1 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('downloadInvoice')
+#2 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/downloadIn...')
+#3 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#4 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#5 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/downloadInvoice&filename=invoice_2.pdf
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/listInvoice
+---
+2025/08/10 21:39:31 [error] [php] Undefined variable $model (C:\xampp\htdocs\inova_clinic\protected\views\site\pages\dashboard.php:18)
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CBaseController.php(126): require()
+#1 C:\xampp\htdocs\yii\framework\web\CBaseController.php(95): SiteController->renderInternal()
+#2 C:\xampp\htdocs\yii\framework\web\CController.php(872): SiteController->renderFile()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(785): SiteController->renderPartial()
+#4 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(45): SiteController->render()
+#5 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionDashboard()
+#6 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams()
+#7 C:\xampp\htdocs\yii\framework\web\CController.php(286): SiteController->runAction()
+#8 C:\xampp\htdocs\yii\framework\web\CController.php(265): SiteController->runActionWithFilters()
+#9 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): SiteController->run()
+#10 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#11 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#12 C:\xampp\htdocs\inova_clinic\index.php(13): CWebApplication->run()
+REQUEST_URI=/inova_clinic/index.php?r=site/dashboard
+in C:\xampp\htdocs\inova_clinic\protected\views\site\pages\dashboard.php (18)
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (45)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 21:40:56 [error] [php] Undefined variable $totalObat (C:\xampp\htdocs\inova_clinic\protected\views\site\pages\dashboard.php:10)
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CBaseController.php(126): require()
+#1 C:\xampp\htdocs\yii\framework\web\CBaseController.php(95): SiteController->renderInternal()
+#2 C:\xampp\htdocs\yii\framework\web\CController.php(872): SiteController->renderFile()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(785): SiteController->renderPartial()
+#4 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(45): SiteController->render()
+#5 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionDashboard()
+#6 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams()
+#7 C:\xampp\htdocs\yii\framework\web\CController.php(286): SiteController->runAction()
+#8 C:\xampp\htdocs\yii\framework\web\CController.php(265): SiteController->runActionWithFilters()
+#9 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): SiteController->run()
+#10 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#11 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#12 C:\xampp\htdocs\inova_clinic\index.php(13): CWebApplication->run()
+REQUEST_URI=/inova_clinic/index.php?r=site/dashboard
+in C:\xampp\htdocs\inova_clinic\protected\views\site\pages\dashboard.php (10)
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (45)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 21:46:00 [error] [php] Undefined variable $obatSering (C:\xampp\htdocs\inova_clinic\protected\views\site\pages\dashboard.php:72)
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CBaseController.php(126): require()
+#1 C:\xampp\htdocs\yii\framework\web\CBaseController.php(95): SiteController->renderInternal()
+#2 C:\xampp\htdocs\yii\framework\web\CController.php(872): SiteController->renderFile()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(785): SiteController->renderPartial()
+#4 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(58): SiteController->render()
+#5 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionDashboard()
+#6 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams()
+#7 C:\xampp\htdocs\yii\framework\web\CController.php(286): SiteController->runAction()
+#8 C:\xampp\htdocs\yii\framework\web\CController.php(265): SiteController->runActionWithFilters()
+#9 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): SiteController->run()
+#10 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#11 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#12 C:\xampp\htdocs\inova_clinic\index.php(13): CWebApplication->run()
+REQUEST_URI=/inova_clinic/index.php?r=site/dashboard
+in C:\xampp\htdocs\inova_clinic\protected\views\site\pages\dashboard.php (72)
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (58)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 21:46:30 [error] [system.db.CDbCommand] CDbCommand::fetchAll() failed: SQLSTATE[42601]: Syntax error: 7 ERROR:  syntax error at or near "to"
+LINE 2:         SELECT o.nama_obat, SUM(to.jumlah) AS total_resep
+                                        ^. The SQL statement executed was: 
+        SELECT o.nama_obat, SUM(to.jumlah) AS total_resep
+        FROM transaksi_obat to
+        JOIN obat o ON o.id = to.obat_id
+        GROUP BY o.nama_obat
+        ORDER BY total_resep DESC
+        LIMIT 5
+    .
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (70)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 21:46:30 [error] [exception.CDbException] CDbException: CDbCommand failed to execute the SQL statement: SQLSTATE[42601]: Syntax error: 7 ERROR:  syntax error at or near "to"
+LINE 2:         SELECT o.nama_obat, SUM(to.jumlah) AS total_resep
+                                        ^. The SQL statement executed was: 
+        SELECT o.nama_obat, SUM(to.jumlah) AS total_resep
+        FROM transaksi_obat to
+        JOIN obat o ON o.id = to.obat_id
+        GROUP BY o.nama_obat
+        ORDER BY total_resep DESC
+        LIMIT 5
+     in C:\xampp\htdocs\yii\framework\db\CDbCommand.php:543
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\db\CDbCommand.php(396): CDbCommand->queryInternal('fetchAll', Array, Array)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(70): CDbCommand->queryAll()
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionDashboard()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('dashboard')
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/dashboard')
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#10 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/dashboard
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/listInvoice
+---
+2025/08/10 22:22:33 [error] [php] compact(): Undefined variable $jumlahKunjunganBulanIni (C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php:80)
+Stack trace:
+#0 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(80): compact()
+#1 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionDashboard()
+#2 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(286): SiteController->runAction()
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(265): SiteController->runActionWithFilters()
+#5 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): SiteController->run()
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#7 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#8 C:\xampp\htdocs\inova_clinic\index.php(13): CWebApplication->run()
+REQUEST_URI=/inova_clinic/index.php?r=site/dashboard
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (80)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 22:23:31 [error] [php] compact(): Undefined variable $$jumlahPasienBulanIni (C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php:80)
+Stack trace:
+#0 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(80): compact()
+#1 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionDashboard()
+#2 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(286): SiteController->runAction()
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(265): SiteController->runActionWithFilters()
+#5 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): SiteController->run()
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#7 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#8 C:\xampp\htdocs\inova_clinic\index.php(13): CWebApplication->run()
+REQUEST_URI=/inova_clinic/index.php?r=site/dashboard
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (80)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 22:24:45 [error] [php] compact(): Undefined variable $kunjunganBulan (C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php:80)
+Stack trace:
+#0 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(80): compact()
+#1 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionDashboard()
+#2 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(286): SiteController->runAction()
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(265): SiteController->runActionWithFilters()
+#5 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): SiteController->run()
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#7 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#8 C:\xampp\htdocs\inova_clinic\index.php(13): CWebApplication->run()
+REQUEST_URI=/inova_clinic/index.php?r=site/dashboard
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (80)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 22:24:47 [error] [php] compact(): Undefined variable $kunjunganBulan (C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php:80)
+Stack trace:
+#0 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(80): compact()
+#1 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionDashboard()
+#2 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(286): SiteController->runAction()
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(265): SiteController->runActionWithFilters()
+#5 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): SiteController->run()
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#7 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#8 C:\xampp\htdocs\inova_clinic\index.php(13): CWebApplication->run()
+REQUEST_URI=/inova_clinic/index.php?r=site/dashboard
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (80)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 22:25:00 [error] [php] Undefined variable $kunjunganBulan (C:\xampp\htdocs\inova_clinic\protected\views\site\pages\dashboard.php:60)
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\web\CBaseController.php(126): require()
+#1 C:\xampp\htdocs\yii\framework\web\CBaseController.php(95): SiteController->renderInternal()
+#2 C:\xampp\htdocs\yii\framework\web\CController.php(872): SiteController->renderFile()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(785): SiteController->renderPartial()
+#4 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(80): SiteController->render()
+#5 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionDashboard()
+#6 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams()
+#7 C:\xampp\htdocs\yii\framework\web\CController.php(286): SiteController->runAction()
+#8 C:\xampp\htdocs\yii\framework\web\CController.php(265): SiteController->runActionWithFilters()
+#9 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): SiteController->run()
+#10 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#11 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#12 C:\xampp\htdocs\inova_clinic\index.php(13): CWebApplication->run()
+REQUEST_URI=/inova_clinic/index.php?r=site/dashboard
+in C:\xampp\htdocs\inova_clinic\protected\views\site\pages\dashboard.php (60)
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (80)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 22:40:11 [error] [system.db.CDbCommand] CDbCommand::fetchAll() failed: SQLSTATE[42703]: Undefined column: 7 ERROR:  column "nama_pasien" does not exist
+LINE 2:     SELECT nama_pasien, created_at
+                   ^. The SQL statement executed was: 
+    SELECT nama_pasien, created_at
+    FROM pasien
+    ORDER BY created_at DESC
+    LIMIT 10
+.
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (62)
+in C:\xampp\htdocs\inova_clinic\index.php (13)
+2025/08/10 22:40:11 [error] [exception.CDbException] CDbException: CDbCommand failed to execute the SQL statement: SQLSTATE[42703]: Undefined column: 7 ERROR:  column "nama_pasien" does not exist
+LINE 2:     SELECT nama_pasien, created_at
+                   ^. The SQL statement executed was: 
+    SELECT nama_pasien, created_at
+    FROM pasien
+    ORDER BY created_at DESC
+    LIMIT 10
+ in C:\xampp\htdocs\yii\framework\db\CDbCommand.php:543
+Stack trace:
+#0 C:\xampp\htdocs\yii\framework\db\CDbCommand.php(396): CDbCommand->queryInternal('fetchAll', Array, Array)
+#1 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(62): CDbCommand->queryAll()
+#2 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionDashboard()
+#3 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(286): CController->runAction(Object(CInlineAction))
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(265): CController->runActionWithFilters(Object(CInlineAction), Array)
+#6 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): CController->run('dashboard')
+#7 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController('site/dashboard')
+#8 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#9 C:\xampp\htdocs\inova_clinic\index.php(13): CApplication->run()
+#10 {main}
+REQUEST_URI=/inova_clinic/index.php?r=site/dashboard
+HTTP_REFERER=http://localhost/inova_clinic/index.php?r=site/listInvoice
+---
+2025/08/10 22:40:55 [error] [php] Undefined array key "nama_pasien" (C:\xampp\htdocs\inova_clinic\protected\views\site\pages\dashboard.php:72)
+Stack trace:
+#0 unknown(0): SiteController->{closure}()
+#1 C:\xampp\htdocs\inova_clinic\protected\views\site\pages\dashboard.php(72): array_map()
+#2 C:\xampp\htdocs\yii\framework\web\CBaseController.php(126): require()
+#3 C:\xampp\htdocs\yii\framework\web\CBaseController.php(95): SiteController->renderInternal()
+#4 C:\xampp\htdocs\yii\framework\web\CController.php(872): SiteController->renderFile()
+#5 C:\xampp\htdocs\yii\framework\web\CController.php(785): SiteController->renderPartial()
+#6 C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php(93): SiteController->render()
+#7 C:\xampp\htdocs\yii\framework\web\actions\CInlineAction.php(49): SiteController->actionDashboard()
+#8 C:\xampp\htdocs\yii\framework\web\CController.php(308): CInlineAction->runWithParams()
+#9 C:\xampp\htdocs\yii\framework\web\CController.php(286): SiteController->runAction()
+#10 C:\xampp\htdocs\yii\framework\web\CController.php(265): SiteController->runActionWithFilters()
+#11 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(282): SiteController->run()
+#12 C:\xampp\htdocs\yii\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#13 C:\xampp\htdocs\yii\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#14 C:\xampp\htdocs\inova_clinic\index.php(13): CWebApplication->run()
+REQUEST_URI=/inova_clinic/index.php?r=site/dashboard
+in C:\xampp\htdocs\inova_clinic\protected\views\site\pages\dashboard.php (72)
+in C:\xampp\htdocs\inova_clinic\protected\views\site\pages\dashboard.php (72)
+in C:\xampp\htdocs\inova_clinic\protected\controllers\SiteController.php (93)
